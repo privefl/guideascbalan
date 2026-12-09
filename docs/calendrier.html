@@ -283,7 +283,12 @@ position: absolute; top: 0; left: 0; width: 100%; height: 100%;
 <section id="ajout-calendrier" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="ajout-calendrier">Comment s’abonner à ce calendrier ?</h2>
 <p>Vous pouvez ajouter ce calendrier à votre calendrier Google en cliquant sur le bouton en bas à droite du calendrier ci-dessous.</p>
-<p>Si vous n’utilisez pas Google Agenda, il vous faudra utiliser ce lien ICS/iCal: <code>https://calendar.google.com/calendar/ical/6c500f8477e391525c62ee82fe0416a3caa043fd8c17eb20da1beebb48f21dbe%40group.calendar.google.com/public/basic.ics</code> pour l’ajouter à votre calendrier.</p>
+<p>Si vous n’utilisez pas Google Agenda, il vous faudra utiliser ce lien ICS/iCal pour ajouter ce calendrier :</p>
+<pre id="ics-url"><code>https://calendar.google.com/calendar/ical/6c500f8477e391525c62ee82fe0416a3caa043fd8c17eb20da1beebb48f21dbe%40group.calendar.google.com/public/basic.ics</code></pre>
+<button onclick="navigator.clipboard.writeText(document.getElementById('ics-url').innerText)">
+Copier le lien
+</button>
+<p><br></p>
 <p>Par exemple sur iPhone, suivez cette procédure:</p>
 <ul>
 <li>Allez dans Réglages &gt; Calendrier &gt; Comptes &gt; Ajouter un compte &gt; Autre.</li>

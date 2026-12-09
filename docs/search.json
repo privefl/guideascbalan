@@ -74,7 +74,7 @@
     "href": "calendrier.html",
     "title": "Calendrier",
     "section": "",
-    "text": "Comment s’abonner à ce calendrier ?\nVous retrouverez dans ce calendrier le programme des entraînements du mardi et du jeudi, ainsi que les courses du coin, et les évènements du club.\nVous pouvez ajouter ce calendrier à votre calendrier Google en cliquant sur le bouton en bas à droite du calendrier ci-dessous.\nSi vous n’utilisez pas Google Agenda, il vous faudra utiliser ce lien ICS/iCal: https://calendar.google.com/calendar/ical/6c500f8477e391525c62ee82fe0416a3caa043fd8c17eb20da1beebb48f21dbe%40group.calendar.google.com/public/basic.ics pour l’ajouter à votre calendrier.\nPar exemple sur iPhone, suivez cette procédure:",
+    "text": "Comment s’abonner à ce calendrier ?\nVous retrouverez dans ce calendrier le programme des entraînements du mardi et du jeudi, ainsi que les courses du coin, et les évènements du club.\nVous pouvez ajouter ce calendrier à votre calendrier Google en cliquant sur le bouton en bas à droite du calendrier ci-dessous.\nSi vous n’utilisez pas Google Agenda, il vous faudra utiliser ce lien ICS/iCal pour ajouter ce calendrier :\nPar exemple sur iPhone, suivez cette procédure:",
     "crumbs": [
       "Calendrier"
     ]
@@ -594,7 +594,7 @@
     "href": "calendrier.html#ajout-calendrier",
     "title": "Calendrier",
     "section": "",
-    "text": "Allez dans Réglages &gt; Calendrier &gt; Comptes &gt; Ajouter un compte &gt; Autre.\nSous “Calendriers”, sélectionnez Ajouter un abonnement au calendrier.\nCollez le lien ICS/iCal dans le champ et appuyez sur Suivant.\nConfigurez un nom pour le calendrier, puis appuyez sur Enregistrer.",
+    "text": "https://calendar.google.com/calendar/ical/6c500f8477e391525c62ee82fe0416a3caa043fd8c17eb20da1beebb48f21dbe%40group.calendar.google.com/public/basic.ics\n\nCopier le lien\n\n\n\n\nAllez dans Réglages &gt; Calendrier &gt; Comptes &gt; Ajouter un compte &gt; Autre.\nSous “Calendriers”, sélectionnez Ajouter un abonnement au calendrier.\nCollez le lien ICS/iCal dans le champ et appuyez sur Suivant.\nConfigurez un nom pour le calendrier, puis appuyez sur Enregistrer.",
     "crumbs": [
       "Calendrier"
     ]
