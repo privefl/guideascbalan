@@ -8,8 +8,6 @@ source("code/spelling-check.R")
 
 Vous retrouverez dans ce calendrier le programme des entraînements du mardi et du jeudi, ainsi que les courses du coin, et les évènements du club.
 
-<br>
-
 <style>
 /* Conteneur de base */
 .calendrier-container {
@@ -56,7 +54,9 @@ position: absolute; top: 0; left: 0; width: 100%; height: 100%;
 
 <br>
 
-Vous pouvez ajouter ce calendrier à votre calendrier Google en cliquant sur le bouton en bas à droite.
+## Comment s'abonner à ce calendrier ? {-#ajout-calendrier}
+
+Vous pouvez ajouter ce calendrier à votre calendrier Google en cliquant sur le bouton en bas à droite du calendrier ci-dessous.
 
 Si vous n'utilisez pas Google Agenda, il vous faudra utiliser ce lien ICS/iCal: `https://calendar.google.com/calendar/ical/6c500f8477e391525c62ee82fe0416a3caa043fd8c17eb20da1beebb48f21dbe%40group.calendar.google.com/public/basic.ics` pour l'ajouter à votre calendrier.
 

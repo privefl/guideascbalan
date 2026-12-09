@@ -74,7 +74,7 @@
     "href": "calendrier.html",
     "title": "Calendrier",
     "section": "",
-    "text": "Vous retrouverez dans ce calendrier le programme des entraînements du mardi et du jeudi, ainsi que les courses du coin, et les évènements du club.\n\n\n\n\n\n \n\n\n\n\n\n\n\n\nVous pouvez ajouter ce calendrier à votre calendrier Google en cliquant sur le bouton en bas à droite.\nSi vous n’utilisez pas Google Agenda, il vous faudra utiliser ce lien ICS/iCal: https://calendar.google.com/calendar/ical/6c500f8477e391525c62ee82fe0416a3caa043fd8c17eb20da1beebb48f21dbe%40group.calendar.google.com/public/basic.ics pour l’ajouter à votre calendrier.\nPar exemple sur iPhone, suivez cette procédure:\n\nAllez dans Réglages &gt; Calendrier &gt; Comptes &gt; Ajouter un compte &gt; Autre.\nSous “Calendriers”, sélectionnez Ajouter un abonnement au calendrier.\nCollez le lien ICS/iCal dans le champ et appuyez sur Suivant.\nConfigurez un nom pour le calendrier, puis appuyez sur Enregistrer.",
+    "text": "Comment s’abonner à ce calendrier ?\nVous retrouverez dans ce calendrier le programme des entraînements du mardi et du jeudi, ainsi que les courses du coin, et les évènements du club.\nVous pouvez ajouter ce calendrier à votre calendrier Google en cliquant sur le bouton en bas à droite du calendrier ci-dessous.\nSi vous n’utilisez pas Google Agenda, il vous faudra utiliser ce lien ICS/iCal: https://calendar.google.com/calendar/ical/6c500f8477e391525c62ee82fe0416a3caa043fd8c17eb20da1beebb48f21dbe%40group.calendar.google.com/public/basic.ics pour l’ajouter à votre calendrier.\nPar exemple sur iPhone, suivez cette procédure:",
     "crumbs": [
       "Calendrier"
     ]
@@ -587,6 +587,16 @@
     "text": "Ce guide vise à vous fournir les outils et les connaissances nécessaires pour progresser en course à pied. N’oubliez pas que chaque coureur est unique et que l’adaptation de ces conseils à votre situation personnelle est essentielle. Restez à l’écoute de votre corps, continuez à apprendre, et surtout, profitez de chaque pas sur le chemin de vos objectifs !\nSi vous avez des questions, demandez aux entraîneurs, voire à moi-même ou à Vincent. N’hésitez pas à me faire des retours et des suggestions pour améliorer ce guide.",
     "crumbs": [
       "Conclusion"
+    ]
+  },
+  {
+    "objectID": "calendrier.html#ajout-calendrier",
+    "href": "calendrier.html#ajout-calendrier",
+    "title": "Calendrier",
+    "section": "",
+    "text": "Allez dans Réglages &gt; Calendrier &gt; Comptes &gt; Ajouter un compte &gt; Autre.\nSous “Calendriers”, sélectionnez Ajouter un abonnement au calendrier.\nCollez le lien ICS/iCal dans le champ et appuyez sur Suivant.\nConfigurez un nom pour le calendrier, puis appuyez sur Enregistrer.",
+    "crumbs": [
+      "Calendrier"
     ]
   }
 ]
