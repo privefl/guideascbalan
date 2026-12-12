@@ -11,3 +11,4 @@ render*.rds
 runs*.tsv
 transcripts/*.vtt
 transcripts/todo.txt
+code/skill-coach-running.md
