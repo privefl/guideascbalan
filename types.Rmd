@@ -1,5 +1,6 @@
 ```{r setup, include=FALSE}
-WORDS_TO_IGNORE <- c("d'EF", "allureCourse", "allureVMA", "WhatsApp", "Péronnet", "Thibault")
+WORDS_TO_IGNORE <- c("d'EF", "allureCourse", "allureVMA", "WhatsApp", "Péronnet", "Thibault",
+                     "Android", "iPhone", "ntfy")
 source("code/knitr-options.R")
 source("code/spelling-check.R")
 source("code/runs.R")
@@ -449,3 +450,15 @@ Pour aller plus loin sur le renforcement musculaire et la préparation physique,
 
 **Exemple** :
 Séance de 20 minutes avec des squats, fentes, sauts, planches, et gainage. Comme dans [cette vidéo](https://www.youtube.com/watch?v=pWpXNzz07H4). Aussi d'autres exercices dans [cette vidéo](https://www.youtube.com/watch?v=Jh4LVAThdE0).
+
+**Des exercices au fil de la journée** :
+pour faire un peu de renforcement musculaire chaque jour sans y penser, le club envoie des exercices courts sur le téléphone, par l'application gratuite ntfy ([iPhone](https://apps.apple.com/us/app/ntfy/id1625396347), [Android](https://play.google.com/store/apps/details?id=io.heckel.ntfy)), sans compte à créer.
+
+- Tous les jours, un exercice de renforcement musculaire de 2 minutes à 10 h, 13 h, 16 h et 20 h. En semaine, ceux de 10 h, 13 h et 16 h ont une version faisable au bureau.
+- Le soir en semaine et à toutes les heures du week-end, une deuxième notification arrive une minute après : un exercice de mobilité (assouplissement ou étirement) d'environ 1 minute.
+- Le mardi et le jeudi, jours d'entraînement du club : aucun exercice de jambes, et pas d'étirement le soir (mieux vaut s'étirer loin d'une séance).
+- Chaque notification donne la consigne, une version plus dure quand il y en a une, les muscles visés et, souvent, une vidéo. Faites ceux que vous pouvez : chaque exercice se suffit à lui-même.
+
+Pour s'abonner : demandez le nom du canal à Florian, à l'entraînement ou sur le groupe WhatsApp du club (il n'est pas publié sur ce site public). Dans l'application, touchez « + », saisissez ce nom, puis autorisez les notifications. Pour arrêter, supprimez l'abonnement dans l'application.
+
+Vous préférez choisir vos horaires, vos règles (par exemple vos jours sans exercices de jambes) et retirer les exercices que vous n'aimez pas ? Florian peut vous préparer une version personnalisée : demandez-lui.
